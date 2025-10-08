@@ -16,6 +16,25 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Authentication (Clerk)
+
+This app uses Clerk for authentication.
+
+1. Create a `.env.local` with your Clerk keys:
+
+```
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_xxxxxxxxxxxxxxxxxxxxx
+CLERK_SECRET_KEY=sk_test_xxxxxxxxxxxxxxxxxxxxx
+```
+
+2. In the Clerk Dashboard, add the following Allowed Callback URLs and Sign-in/Sign-up URLs if needed:
+
+- `http://localhost:3000`
+- `http://localhost:3000/sign-in`
+- `http://localhost:3000/sign-up`
+
+3. Start the dev server. The landing header `Sign in` opens a modal; direct routes exist at `/sign-in` and `/sign-up`.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
